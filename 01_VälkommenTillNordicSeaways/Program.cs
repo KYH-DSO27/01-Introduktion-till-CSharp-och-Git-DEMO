@@ -1,6 +1,6 @@
 using System.Diagnostics;
 
-Console.WriteLine("Hello, World!");
+Console.WriteLine("Hej världen!");
 
 if (Debugger.IsAttached)
 {
