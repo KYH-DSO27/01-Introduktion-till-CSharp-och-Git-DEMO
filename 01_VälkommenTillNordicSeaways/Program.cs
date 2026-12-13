@@ -1,6 +1,10 @@
 using System.Diagnostics;
 
-Console.WriteLine("Hej världen!");
+Console.Title = "Nordic Seaways";
+Console.ForegroundColor = ConsoleColor.DarkYellow;
+Console.WriteLine("AVGÅNG\t\tDESTINATION\tSTATUS");
+Console.ResetColor();
+Console.WriteLine("18:45\t\tKiel\t\tOmbordstigning");
 
 if (Debugger.IsAttached)
 {
